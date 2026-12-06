@@ -17,6 +17,10 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, '/public/homepage.html'))
 })
 
+app.get('/meteorologia', (req, res) => {
+    res.sendFile(path.join(__dirname, '/public/meteorologia.html'))
+})
+
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`)
 })
